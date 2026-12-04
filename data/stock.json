@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T22:33:12+00:00",
+  "updated_at": "2026-12-04T23:05:51+00:00",
   "products": [
     {
       "id": "demo-pinguino",
@@ -54,7 +54,7 @@
         }
       ],
       "status": "available",
-      "checked_at": "2026-12-04T22:33:12+00:00"
+      "checked_at": "2026-12-04T23:05:47+00:00"
     },
     {
       "id": "demo-comfee",
@@ -109,7 +109,7 @@
         }
       ],
       "status": "out_of_stock",
-      "checked_at": "2026-12-04T22:33:12+00:00"
+      "checked_at": "2026-12-04T23:05:47+00:00"
     },
     {
       "id": "euronics-argo-elite-plus",
@@ -220,6 +220,14 @@
           "status": "out_of_stock"
         },
         {
+          "store": "T.P.A. Elettronica Srl",
+          "city": "Carsoli",
+          "address": "Via Tiburtina Valeria, Km 69,5, 67061 Carsoli",
+          "lat": 42.11653,
+          "lon": 13.11398,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS CORCIANO CENTRO COMM.LE QUASAR",
           "city": "Corciano",
           "address": "Via Aldo capitini (Centro Comm. Quasar), 06073 Corciano",
@@ -281,6 +289,14 @@
           "address": "Via Naro, 2/4, 00071 Pomezia",
           "lat": 41.682993,
           "lon": 12.506062,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Elettrosat Srl",
+          "city": "Matelica",
+          "address": "Via Alessandro Ottoni, 9, 62024 Matelica",
+          "lat": 43.267093,
+          "lon": 13.010646,
           "status": "out_of_stock"
         },
         {
@@ -372,6 +388,14 @@
           "status": "out_of_stock"
         },
         {
+          "store": "EURONICS CITY MORROVALLE",
+          "city": "Morrovalle",
+          "address": "Via Dante Alighieri, 105/A, 62010 Morrovalle",
+          "lat": 43.270948,
+          "lon": 13.589303,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS SIENA",
           "city": "Siena",
           "address": "Via Massetana Romana,62, 53100 Siena",
@@ -412,6 +436,14 @@
           "status": "out_of_stock"
         },
         {
+          "store": "Eurocommerciale Srl",
+          "city": "Atina Inferiore",
+          "address": "Via Le Forme, 03042 Atina Inferiore",
+          "lat": 41.631586,
+          "lon": 13.777004,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS BIBBIENA",
           "city": "Bibbiena",
           "address": "Località Palazzetto (Centro Comm. Il Casentino), 52011 Bibbiena",
@@ -433,6 +465,14 @@
           "address": "Strada Provinciale,152, 58022 Follonica",
           "lat": 42.935635,
           "lon": 10.779571,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Mercatone Casa di Battistella Marco",
+          "city": "Castel di Sangro",
+          "address": "Via degli Abruzzi,68, 67031 Castel di Sangro",
+          "lat": 41.764445,
+          "lon": 14.097744,
           "status": "out_of_stock"
         },
         {
@@ -660,6 +700,14 @@
           "status": "out_of_stock"
         },
         {
+          "store": "Quadrifoglio Srl",
+          "city": "Circello",
+          "address": "Via Roma,51, 82020 Circello",
+          "lat": 41.35683,
+          "lon": 14.8097,
+          "status": "out_of_stock"
+        },
+        {
           "store": "Tufano Teresa Srl",
           "city": "Casoria",
           "address": "S.S. Sannitica 87, Km. 7 (Centro Comm. Tufano), 80026 Casoria",
@@ -689,6 +737,14 @@
           "address": "Via S. Salvatore (Centro Comm. Casoria Park ), 80026 Casoria",
           "lat": 40.898623,
           "lon": 14.311439,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "F.A.R.C. Srl",
+          "city": "Foglianise",
+          "address": "Via Contrada Utile,11, 82030 Foglianise",
+          "lat": 41.15745,
+          "lon": 14.6744,
           "status": "out_of_stock"
         },
         {
@@ -748,6 +804,14 @@
           "status": "out_of_stock"
         },
         {
+          "store": "Electronic's House Srl",
+          "city": "San Bartolomeo in Galdo",
+          "address": "Via 9/1, 25, 82028 San Bartolomeo in Galdo",
+          "lat": 41.41529,
+          "lon": 15.01731,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS - TUFANO BENEVENTO",
           "city": "Benevento",
           "address": "Via dei Longobardi, 24 (Centro Comm. I Sanniti), 82100 Benevento",
@@ -764,6 +828,22 @@
           "status": "out_of_stock"
         },
         {
+          "store": "Drin Market di Coronato Vincenzo",
+          "city": "Lesina",
+          "address": "V.le Piemonte, 4, 71010 Lesina",
+          "lat": 41.861525,
+          "lon": 15.354082,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Patella Sas dei F.lli Patella Sandra e Agostino",
+          "city": "Torremaggiore",
+          "address": "Via L.Rossi, 93, 71017 Torremaggiore",
+          "lat": 41.69114,
+          "lon": 15.28696,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS PIEVE FOSCIANA",
           "city": "Pieve Fosciana",
           "address": "Via Nazionale,26, 55036 Pieve Fosciana",
@@ -777,6 +857,14 @@
           "address": "Via comunale Traversa Andolfi snc, 80058 Torre Annunziata",
           "lat": 40.755209,
           "lon": 14.470018,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Iacubino Angelo Mario",
+          "city": "Apricena",
+          "address": "Via Principessa Maria Jose', 13, 71011 Apricena",
+          "lat": 41.785884,
+          "lon": 15.443743,
           "status": "out_of_stock"
         },
         {
@@ -812,11 +900,43 @@
           "status": "out_of_stock"
         },
         {
+          "store": "Elettrodomestici Tedeschi",
+          "city": "Lucera",
+          "address": "P.zza Gaetano Pitta, 71036 Lucera",
+          "lat": 41.501712,
+          "lon": 15.346003,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS - TUFANO NOCERA",
           "city": "Nocera Inferiore",
           "address": "Via Napoli, 126, 84014 Nocera Inferiore",
           "lat": 40.74698,
           "lon": 14.631413,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Guarino Biagino",
+          "city": "Mirabella Eclano",
+          "address": "Via Nazionale Passo, 83036 Mirabella Eclano",
+          "lat": 41.071716,
+          "lon": 15.062634,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "ANZIVINO MANLIO",
+          "city": "Orsara di Puglia",
+          "address": "Corso Emanuele 59, 71027 Orsara di Puglia",
+          "lat": 41.28158,
+          "lon": 15.265684,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Arredohouse di Cannavale Antonio",
+          "city": "Troia",
+          "address": "S.S. Paolo Zona PIP Lotto 7/A, 71029 Troia",
+          "lat": 41.3704,
+          "lon": 15.346808,
           "status": "out_of_stock"
         },
         {
@@ -852,6 +972,14 @@
           "status": "out_of_stock"
         },
         {
+          "store": "La Torre Giuseppe",
+          "city": "Foggia",
+          "address": "Via Perrone, 23 ang. Via Taranto 71, 71100 Foggia",
+          "lat": 41.457198,
+          "lon": 15.554598,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS FOGGIA CENTRO COMM.LE MONGOLFIERA",
           "city": "Foggia",
           "address": "V.le degli Aviatori (C.C. Mongolfiera), 71122 Foggia",
@@ -860,11 +988,35 @@
           "status": "out_of_stock"
         },
         {
+          "store": "Electric di Riccardo del Campo",
+          "city": "Cagnano Varano",
+          "address": "V.le Aldo Moro, 7/C, 71010 Cagnano Varano",
+          "lat": 41.830952,
+          "lon": 15.767025,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "F.LLI RICCIARDI S.N.C.",
+          "city": "San Giovanni Rotondo",
+          "address": "Via Foggia, 243, 71013 San Giovanni Rotondo",
+          "lat": 41.70397,
+          "lon": 15.730204,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS - TUFANO SALERNO",
           "city": "Salerno",
           "address": "Via Roberto Wenner, 27, 84127 Salerno",
           "lat": 40.636665,
           "lon": 14.83796,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "D'ERRICO LEONARDO PIO",
+          "city": "Ischitella",
+          "address": "Via Salvo d'Acquisto,39, 71010 Ischitella",
+          "lat": 41.90549,
+          "lon": 15.89799,
           "status": "out_of_stock"
         },
         {
@@ -884,6 +1036,22 @@
           "status": "out_of_stock"
         },
         {
+          "store": "Curcio Giuseppe",
+          "city": "Bisaccia",
+          "address": "Via degli Osci, 83044 Bisaccia",
+          "lat": 41.009137,
+          "lon": 15.353306,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Aghilar Gerardo",
+          "city": "Orta Nova",
+          "address": "Via De Gasperi, 10/12, 71045 Orta Nova",
+          "lat": 41.330758,
+          "lon": 15.705357,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS MONTE SANT'ANGELO",
           "city": "Monte Sant' Angelo",
           "address": "C.da Pace Zona Macchia (Centro Comm. Del Gargano, 71037 Monte Sant' Angelo",
@@ -900,6 +1068,22 @@
           "status": "out_of_stock"
         },
         {
+          "store": "San Filippo C.& C. Sas",
+          "city": "Capaccio",
+          "address": "Via Magna Grecia,460, 84047 Capaccio",
+          "lat": 40.454093,
+          "lon": 15.011712,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "TECH STORE SRL",
+          "city": "Vieste",
+          "address": "P.zza Santa Maria delle Grazie, 17, 71019 Vieste",
+          "lat": 41.87964,
+          "lon": 16.17301,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS CERIGNOLA",
           "city": "Cerignola",
           "address": "Via USA,81/83, 71042 Cerignola",
@@ -913,6 +1097,14 @@
           "address": "Via Napoleone Colajanni snc, 43126 Parma",
           "lat": 44.81091,
           "lon": 10.293462,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Sa.Ma. Srl",
+          "city": "Lavello",
+          "address": "C.so Giustino Fortunato, 1/A, 85024 Lavello",
+          "lat": 41.051427,
+          "lon": 15.797112,
           "status": "out_of_stock"
         },
         {
@@ -964,6 +1156,22 @@
           "status": "out_of_stock"
         },
         {
+          "store": "Gentile Antonio e Carmine Snc",
+          "city": "Polla",
+          "address": "Via Luigi Curto, 91, 84035 Polla",
+          "lat": 40.51697,
+          "lon": 15.499323,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Connect snc",
+          "city": "Vallo della Lucania",
+          "address": "Via A. Rubino,261, 84070 Vallo della Lucania",
+          "lat": 40.23369,
+          "lon": 15.26906,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS BARLETTA",
           "city": "Barletta",
           "address": "Via Trani, 61, 76121 Barletta",
@@ -977,6 +1185,14 @@
           "address": "Via Fenil Novo, 25, 37036 San Martino Buon Albergo",
           "lat": 45.415658,
           "lon": 11.088054,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Muraglia Ruggiero & C. Sas",
+          "city": "Andria",
+          "address": "Via Barletta,89, 70031 Andria",
+          "lat": 41.24046,
+          "lon": 16.29431,
           "status": "out_of_stock"
         },
         {
@@ -1060,11 +1276,35 @@
           "status": "out_of_stock"
         },
         {
+          "store": "Tecno Doc di Mastandrea Giovanna",
+          "city": "Giovinazzo",
+          "address": "Via Depreclosis, 2 ang. A. Gioia,38, 70054 Giovinazzo",
+          "lat": 41.185194,
+          "lon": 16.668034,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Caso Elettrodomestici Srl",
+          "city": "Gravina in Puglia",
+          "address": "Via Messina, 11, 70024 Gravina in Puglia",
+          "lat": 40.816509,
+          "lon": 16.42237,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS GAVARDO",
           "city": "Gavardo",
           "address": "Via Gianbattista Bruni Conter, 2, 25085 Gavardo",
           "lat": 45.576686,
           "lon": 10.444375,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Sos Elettrodomestici",
+          "city": "Bitonto",
+          "address": "Via Martucci Zecca, 22, 70032 Bitonto",
+          "lat": 41.111607,
+          "lon": 16.692184,
           "status": "out_of_stock"
         },
         {
@@ -1081,6 +1321,14 @@
           "address": "V.le Porto Torres (Centro Comm. Porte di Sassari), 07100 Sassari",
           "lat": 40.739053,
           "lon": 8.535788,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Giovanniello Domenico",
+          "city": "Palo del Colle",
+          "address": "Via Forges Davanzati, 22, 70027 Palo del Colle",
+          "lat": 41.058202,
+          "lon": 16.70029,
           "status": "out_of_stock"
         },
         {
@@ -1220,6 +1468,30 @@
           "status": "out_of_stock"
         },
         {
+          "store": "COLUCCI ELETTRODOMESTICI DI COLUCCI NICOLA & C snc",
+          "city": "Noicattaro",
+          "address": "Via Principe Umberto, 74, 70016 Noicattaro",
+          "lat": 41.035613,
+          "lon": 16.987418,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Elettroimpianti di Sassone Giuseppe",
+          "city": "Viggianello",
+          "address": "C.da Anzoleconte, 85040 Viggianello",
+          "lat": 39.9757,
+          "lon": 16.0286,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Papaleo Elettrodomestici di Tiziano A. Papaleo",
+          "city": "San Severino Lucano",
+          "address": "Via Circumvallazione, 13, 85030 San Severino Lucano",
+          "lat": 40.02047,
+          "lon": 16.13625,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS ALESSANDRIA",
           "city": "Alessandria",
           "address": "Via Marengo, 64, 15121 Alessandria",
@@ -1228,11 +1500,59 @@
           "status": "out_of_stock"
         },
         {
+          "store": "Mass Tech Srls",
+          "city": "Pisticci",
+          "address": "Via Giulio Cesare,1/3, 75015 Pisticci",
+          "lat": 40.39081,
+          "lon": 16.55405,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Ciavarella Pasquale",
+          "city": "Mola di Bari",
+          "address": "Via Van Westerhout, 62/A, 70042 Mola di Bari",
+          "lat": 41.06195,
+          "lon": 17.08833,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Punto Elettrico Srls",
+          "city": "Laterza",
+          "address": "Via Industrie Conte, 74014 Laterza",
+          "lat": 40.632726,
+          "lon": 16.811511,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Liuzzi Vito",
+          "city": "Conversano",
+          "address": "Via Lgo Sassano, 26, 70014 Conversano",
+          "lat": 40.963633,
+          "lon": 17.067372,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Gorifer Srl",
+          "city": "Diamante",
+          "address": "SS.18 Km 273.800 C.da Le Monache, 87023 Diamante",
+          "lat": 39.68869,
+          "lon": 15.817969,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS DALMINE",
           "city": "Dalmine",
           "address": "Via Roggia Serio Grande, 14, 24044 Dalmine",
           "lat": 45.653892,
           "lon": 9.620445,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "IL PUNTO ELETTRICO",
+          "city": "Castellaneta",
+          "address": "Via San Francesco, 100, 74011 Castellaneta",
+          "lat": 40.628081,
+          "lon": 16.926564,
           "status": "out_of_stock"
         },
         {
@@ -1281,6 +1601,14 @@
           "address": "Via Socce, 2, 38038 Tesero",
           "lat": 46.288821,
           "lon": 11.507002,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Lattarulo Maria",
+          "city": "Mottola",
+          "address": "Via della Concordia,23, 74017 Mottola",
+          "lat": 40.63712,
+          "lon": 17.03663,
           "status": "out_of_stock"
         },
         {
@@ -1337,6 +1665,14 @@
           "address": "V.le Cavalli D'Olivola, 6, 15033 Casale Monferrato",
           "lat": 45.132625,
           "lon": 8.45095,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Multisystem Srl",
+          "city": "Massafra",
+          "address": "P.zza Dante Alighieri, 2, 74016 Massafra",
+          "lat": 40.593444,
+          "lon": 17.113321,
           "status": "out_of_stock"
         },
         {
@@ -1468,11 +1804,35 @@
           "status": "out_of_stock"
         },
         {
+          "store": "Eldom Planet Srl",
+          "city": "Taverna di Montalto Uffugo",
+          "address": "Via Giuseppe Verdi, 130, 87046 Taverna di Montalto Uffugo",
+          "lat": 39.435528,
+          "lon": 16.235322,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS CARMAGNOLA",
           "city": "Carmagnola",
           "address": "Via Sommariva, 19/1 (Parco Comm. Il Conte di Carmagnola), 10022 Carmagnola",
           "lat": 44.84601354713774,
           "lon": 7.732179477479434,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Serra Srl",
+          "city": "Corigliano Rossano",
+          "address": "Via Walt Disney, 87064 Corigliano Rossano",
+          "lat": 39.626375,
+          "lon": 16.517902,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Elettrodomestici Spagnulo",
+          "city": "Grottaglie",
+          "address": "Via A. Diaz, 28, 74023 Grottaglie",
+          "lat": 40.53722,
+          "lon": 17.432181,
           "status": "out_of_stock"
         },
         {
@@ -1484,11 +1844,27 @@
           "status": "out_of_stock"
         },
         {
+          "store": "Bellanova Giuseppe",
+          "city": "Carovigno",
+          "address": "Via C. Braico, 14, 72012 Carovigno",
+          "lat": 40.706513,
+          "lon": 17.660476,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS FRANCAVILLA FONTANA",
           "city": "Francavilla Fontana",
           "address": "Via per Grottaglie km 0,800, 72021 Francavilla Fontana",
           "lat": 40.532085,
           "lon": 17.562281,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Miniluci Srl",
+          "city": "San Marzano di San Giuseppe",
+          "address": "Via Colombo 45/c, 74020 San Marzano di San Giuseppe",
+          "lat": 40.450688,
+          "lon": 17.50286,
           "status": "out_of_stock"
         },
         {
@@ -1692,11 +2068,35 @@
           "status": "out_of_stock"
         },
         {
+          "store": "Cellular Center di Curcio Patrizia",
+          "city": "Mesoraca",
+          "address": "Via Garibaldi, 18 bis, 88838 Mesoraca",
+          "lat": 39.077689,
+          "lon": 16.790694,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Minniti Group Gra Srl",
+          "city": "Rocca Di Neto",
+          "address": "Via Aldo Moro, 44, 88821 Rocca Di Neto",
+          "lat": 39.18901,
+          "lon": 17.00615,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS LECCE",
           "city": "Lecce",
           "address": "Viale Grassi ang. Via San Pietro in Lama snc, 73100 Lecce",
           "lat": 40.34385,
           "lon": 18.15585,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Magic Srl",
+          "city": "Nardò",
+          "address": "Via XXV Luglio 68/68, 73048 Nardò",
+          "lat": 40.170876,
+          "lon": 18.037865,
           "status": "out_of_stock"
         },
         {
@@ -1724,11 +2124,43 @@
           "status": "out_of_stock"
         },
         {
+          "store": "Piccolo Pim Srl",
+          "city": "Aradeo",
+          "address": "Via Paolo VI, 58, 73040 Aradeo",
+          "lat": 40.1293,
+          "lon": 18.12259,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS - BRUNO GIOIA TAURO",
           "city": "Gioia Tauro",
           "address": "Via Nazionale, 111 (Parco Comm. Annunziata), 89013 Gioia Tauro",
           "lat": 38.40889,
           "lon": 15.91674,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Terranova Multimedia Srl",
+          "city": "Galatina",
+          "address": "Via Corigliano, 80, 73013 Galatina",
+          "lat": 40.175044,
+          "lon": 18.178659,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Tommasi Giuseppe",
+          "city": "Calimera",
+          "address": "Via Roma, 213, 73021 Calimera",
+          "lat": 40.24696,
+          "lon": 18.27192,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Moviestars SRL",
+          "city": "Taviano",
+          "address": "Via Regina Margherita,5, 73057 Taviano",
+          "lat": 39.98355,
+          "lon": 18.08155,
           "status": "out_of_stock"
         },
         {
@@ -1788,6 +2220,30 @@
           "status": "out_of_stock"
         },
         {
+          "store": "Fiorito Marcello",
+          "city": "Ugento",
+          "address": "P.za Italia,6, 73059 Ugento",
+          "lat": 39.92567,
+          "lon": 18.15666,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Enea Damiano",
+          "city": "Taurisano",
+          "address": "C.so Vanini, 42, 73056 Taurisano",
+          "lat": 39.95699,
+          "lon": 18.212487,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Monteduro Vincenzo",
+          "city": "San Cassiano",
+          "address": "Via Lecce, 16, 73020 San Cassiano",
+          "lat": 40.057612,
+          "lon": 18.331007,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS - LA VIA LATTEA REGGIO CALABRIA",
           "city": "Reggio Calabria",
           "address": "Viale Calabria, 310 (Parco Comm.le Le Ninfee), 89132 Reggio Calabria",
@@ -1801,6 +2257,14 @@
           "address": "Via degli Angeli c/o Centro Comm. Gli Angeli, 73054 Presicce",
           "lat": 39.891147,
           "lon": 18.2671,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Elettrodomestici di Bruno Stefano e Francesco",
+          "city": "Otranto",
+          "address": "Via San Giovanni, 30, 73028 Otranto",
+          "lat": 40.149126,
+          "lon": 18.484982,
           "status": "out_of_stock"
         },
         {
@@ -1948,7 +2412,7 @@
           "status": "out_of_stock"
         }
       ],
-      "checked_at": "2026-12-04T22:33:12+00:00"
+      "checked_at": "2026-12-04T23:05:49+00:00"
     },
     {
       "id": "euronics-samsung-monosplit",
@@ -2059,6 +2523,14 @@
           "status": "out_of_stock"
         },
         {
+          "store": "T.P.A. Elettronica Srl",
+          "city": "Carsoli",
+          "address": "Via Tiburtina Valeria, Km 69,5, 67061 Carsoli",
+          "lat": 42.11653,
+          "lon": 13.11398,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS CORCIANO CENTRO COMM.LE QUASAR",
           "city": "Corciano",
           "address": "Via Aldo capitini (Centro Comm. Quasar), 06073 Corciano",
@@ -2120,6 +2592,14 @@
           "address": "Via Naro, 2/4, 00071 Pomezia",
           "lat": 41.682993,
           "lon": 12.506062,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Elettrosat Srl",
+          "city": "Matelica",
+          "address": "Via Alessandro Ottoni, 9, 62024 Matelica",
+          "lat": 43.267093,
+          "lon": 13.010646,
           "status": "out_of_stock"
         },
         {
@@ -2211,6 +2691,14 @@
           "status": "out_of_stock"
         },
         {
+          "store": "EURONICS CITY MORROVALLE",
+          "city": "Morrovalle",
+          "address": "Via Dante Alighieri, 105/A, 62010 Morrovalle",
+          "lat": 43.270948,
+          "lon": 13.589303,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS SIENA",
           "city": "Siena",
           "address": "Via Massetana Romana,62, 53100 Siena",
@@ -2251,6 +2739,14 @@
           "status": "out_of_stock"
         },
         {
+          "store": "Eurocommerciale Srl",
+          "city": "Atina Inferiore",
+          "address": "Via Le Forme, 03042 Atina Inferiore",
+          "lat": 41.631586,
+          "lon": 13.777004,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS BIBBIENA",
           "city": "Bibbiena",
           "address": "Località Palazzetto (Centro Comm. Il Casentino), 52011 Bibbiena",
@@ -2272,6 +2768,14 @@
           "address": "Strada Provinciale,152, 58022 Follonica",
           "lat": 42.935635,
           "lon": 10.779571,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Mercatone Casa di Battistella Marco",
+          "city": "Castel di Sangro",
+          "address": "Via degli Abruzzi,68, 67031 Castel di Sangro",
+          "lat": 41.764445,
+          "lon": 14.097744,
           "status": "out_of_stock"
         },
         {
@@ -2499,6 +3003,14 @@
           "status": "out_of_stock"
         },
         {
+          "store": "Quadrifoglio Srl",
+          "city": "Circello",
+          "address": "Via Roma,51, 82020 Circello",
+          "lat": 41.35683,
+          "lon": 14.8097,
+          "status": "out_of_stock"
+        },
+        {
           "store": "Tufano Teresa Srl",
           "city": "Casoria",
           "address": "S.S. Sannitica 87, Km. 7 (Centro Comm. Tufano), 80026 Casoria",
@@ -2528,6 +3040,14 @@
           "address": "Via S. Salvatore (Centro Comm. Casoria Park ), 80026 Casoria",
           "lat": 40.898623,
           "lon": 14.311439,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "F.A.R.C. Srl",
+          "city": "Foglianise",
+          "address": "Via Contrada Utile,11, 82030 Foglianise",
+          "lat": 41.15745,
+          "lon": 14.6744,
           "status": "out_of_stock"
         },
         {
@@ -2587,6 +3107,14 @@
           "status": "out_of_stock"
         },
         {
+          "store": "Electronic's House Srl",
+          "city": "San Bartolomeo in Galdo",
+          "address": "Via 9/1, 25, 82028 San Bartolomeo in Galdo",
+          "lat": 41.41529,
+          "lon": 15.01731,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS - TUFANO BENEVENTO",
           "city": "Benevento",
           "address": "Via dei Longobardi, 24 (Centro Comm. I Sanniti), 82100 Benevento",
@@ -2603,6 +3131,22 @@
           "status": "out_of_stock"
         },
         {
+          "store": "Drin Market di Coronato Vincenzo",
+          "city": "Lesina",
+          "address": "V.le Piemonte, 4, 71010 Lesina",
+          "lat": 41.861525,
+          "lon": 15.354082,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Patella Sas dei F.lli Patella Sandra e Agostino",
+          "city": "Torremaggiore",
+          "address": "Via L.Rossi, 93, 71017 Torremaggiore",
+          "lat": 41.69114,
+          "lon": 15.28696,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS PIEVE FOSCIANA",
           "city": "Pieve Fosciana",
           "address": "Via Nazionale,26, 55036 Pieve Fosciana",
@@ -2616,6 +3160,14 @@
           "address": "Via comunale Traversa Andolfi snc, 80058 Torre Annunziata",
           "lat": 40.755209,
           "lon": 14.470018,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Iacubino Angelo Mario",
+          "city": "Apricena",
+          "address": "Via Principessa Maria Jose', 13, 71011 Apricena",
+          "lat": 41.785884,
+          "lon": 15.443743,
           "status": "out_of_stock"
         },
         {
@@ -2651,11 +3203,43 @@
           "status": "out_of_stock"
         },
         {
+          "store": "Elettrodomestici Tedeschi",
+          "city": "Lucera",
+          "address": "P.zza Gaetano Pitta, 71036 Lucera",
+          "lat": 41.501712,
+          "lon": 15.346003,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS - TUFANO NOCERA",
           "city": "Nocera Inferiore",
           "address": "Via Napoli, 126, 84014 Nocera Inferiore",
           "lat": 40.74698,
           "lon": 14.631413,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Guarino Biagino",
+          "city": "Mirabella Eclano",
+          "address": "Via Nazionale Passo, 83036 Mirabella Eclano",
+          "lat": 41.071716,
+          "lon": 15.062634,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "ANZIVINO MANLIO",
+          "city": "Orsara di Puglia",
+          "address": "Corso Emanuele 59, 71027 Orsara di Puglia",
+          "lat": 41.28158,
+          "lon": 15.265684,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Arredohouse di Cannavale Antonio",
+          "city": "Troia",
+          "address": "S.S. Paolo Zona PIP Lotto 7/A, 71029 Troia",
+          "lat": 41.3704,
+          "lon": 15.346808,
           "status": "out_of_stock"
         },
         {
@@ -2691,6 +3275,14 @@
           "status": "out_of_stock"
         },
         {
+          "store": "La Torre Giuseppe",
+          "city": "Foggia",
+          "address": "Via Perrone, 23 ang. Via Taranto 71, 71100 Foggia",
+          "lat": 41.457198,
+          "lon": 15.554598,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS FOGGIA CENTRO COMM.LE MONGOLFIERA",
           "city": "Foggia",
           "address": "V.le degli Aviatori (C.C. Mongolfiera), 71122 Foggia",
@@ -2699,11 +3291,35 @@
           "status": "out_of_stock"
         },
         {
+          "store": "Electric di Riccardo del Campo",
+          "city": "Cagnano Varano",
+          "address": "V.le Aldo Moro, 7/C, 71010 Cagnano Varano",
+          "lat": 41.830952,
+          "lon": 15.767025,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "F.LLI RICCIARDI S.N.C.",
+          "city": "San Giovanni Rotondo",
+          "address": "Via Foggia, 243, 71013 San Giovanni Rotondo",
+          "lat": 41.70397,
+          "lon": 15.730204,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS - TUFANO SALERNO",
           "city": "Salerno",
           "address": "Via Roberto Wenner, 27, 84127 Salerno",
           "lat": 40.636665,
           "lon": 14.83796,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "D'ERRICO LEONARDO PIO",
+          "city": "Ischitella",
+          "address": "Via Salvo d'Acquisto,39, 71010 Ischitella",
+          "lat": 41.90549,
+          "lon": 15.89799,
           "status": "out_of_stock"
         },
         {
@@ -2723,6 +3339,22 @@
           "status": "out_of_stock"
         },
         {
+          "store": "Curcio Giuseppe",
+          "city": "Bisaccia",
+          "address": "Via degli Osci, 83044 Bisaccia",
+          "lat": 41.009137,
+          "lon": 15.353306,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Aghilar Gerardo",
+          "city": "Orta Nova",
+          "address": "Via De Gasperi, 10/12, 71045 Orta Nova",
+          "lat": 41.330758,
+          "lon": 15.705357,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS MONTE SANT'ANGELO",
           "city": "Monte Sant' Angelo",
           "address": "C.da Pace Zona Macchia (Centro Comm. Del Gargano, 71037 Monte Sant' Angelo",
@@ -2739,6 +3371,22 @@
           "status": "out_of_stock"
         },
         {
+          "store": "San Filippo C.& C. Sas",
+          "city": "Capaccio",
+          "address": "Via Magna Grecia,460, 84047 Capaccio",
+          "lat": 40.454093,
+          "lon": 15.011712,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "TECH STORE SRL",
+          "city": "Vieste",
+          "address": "P.zza Santa Maria delle Grazie, 17, 71019 Vieste",
+          "lat": 41.87964,
+          "lon": 16.17301,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS CERIGNOLA",
           "city": "Cerignola",
           "address": "Via USA,81/83, 71042 Cerignola",
@@ -2752,6 +3400,14 @@
           "address": "Via Napoleone Colajanni snc, 43126 Parma",
           "lat": 44.81091,
           "lon": 10.293462,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Sa.Ma. Srl",
+          "city": "Lavello",
+          "address": "C.so Giustino Fortunato, 1/A, 85024 Lavello",
+          "lat": 41.051427,
+          "lon": 15.797112,
           "status": "out_of_stock"
         },
         {
@@ -2803,6 +3459,22 @@
           "status": "out_of_stock"
         },
         {
+          "store": "Gentile Antonio e Carmine Snc",
+          "city": "Polla",
+          "address": "Via Luigi Curto, 91, 84035 Polla",
+          "lat": 40.51697,
+          "lon": 15.499323,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Connect snc",
+          "city": "Vallo della Lucania",
+          "address": "Via A. Rubino,261, 84070 Vallo della Lucania",
+          "lat": 40.23369,
+          "lon": 15.26906,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS BARLETTA",
           "city": "Barletta",
           "address": "Via Trani, 61, 76121 Barletta",
@@ -2816,6 +3488,14 @@
           "address": "Via Fenil Novo, 25, 37036 San Martino Buon Albergo",
           "lat": 45.415658,
           "lon": 11.088054,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Muraglia Ruggiero & C. Sas",
+          "city": "Andria",
+          "address": "Via Barletta,89, 70031 Andria",
+          "lat": 41.24046,
+          "lon": 16.29431,
           "status": "out_of_stock"
         },
         {
@@ -2899,11 +3579,35 @@
           "status": "out_of_stock"
         },
         {
+          "store": "Tecno Doc di Mastandrea Giovanna",
+          "city": "Giovinazzo",
+          "address": "Via Depreclosis, 2 ang. A. Gioia,38, 70054 Giovinazzo",
+          "lat": 41.185194,
+          "lon": 16.668034,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Caso Elettrodomestici Srl",
+          "city": "Gravina in Puglia",
+          "address": "Via Messina, 11, 70024 Gravina in Puglia",
+          "lat": 40.816509,
+          "lon": 16.42237,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS GAVARDO",
           "city": "Gavardo",
           "address": "Via Gianbattista Bruni Conter, 2, 25085 Gavardo",
           "lat": 45.576686,
           "lon": 10.444375,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Sos Elettrodomestici",
+          "city": "Bitonto",
+          "address": "Via Martucci Zecca, 22, 70032 Bitonto",
+          "lat": 41.111607,
+          "lon": 16.692184,
           "status": "out_of_stock"
         },
         {
@@ -2920,6 +3624,14 @@
           "address": "V.le Porto Torres (Centro Comm. Porte di Sassari), 07100 Sassari",
           "lat": 40.739053,
           "lon": 8.535788,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Giovanniello Domenico",
+          "city": "Palo del Colle",
+          "address": "Via Forges Davanzati, 22, 70027 Palo del Colle",
+          "lat": 41.058202,
+          "lon": 16.70029,
           "status": "out_of_stock"
         },
         {
@@ -3059,6 +3771,30 @@
           "status": "out_of_stock"
         },
         {
+          "store": "COLUCCI ELETTRODOMESTICI DI COLUCCI NICOLA & C snc",
+          "city": "Noicattaro",
+          "address": "Via Principe Umberto, 74, 70016 Noicattaro",
+          "lat": 41.035613,
+          "lon": 16.987418,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Elettroimpianti di Sassone Giuseppe",
+          "city": "Viggianello",
+          "address": "C.da Anzoleconte, 85040 Viggianello",
+          "lat": 39.9757,
+          "lon": 16.0286,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Papaleo Elettrodomestici di Tiziano A. Papaleo",
+          "city": "San Severino Lucano",
+          "address": "Via Circumvallazione, 13, 85030 San Severino Lucano",
+          "lat": 40.02047,
+          "lon": 16.13625,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS ALESSANDRIA",
           "city": "Alessandria",
           "address": "Via Marengo, 64, 15121 Alessandria",
@@ -3067,11 +3803,59 @@
           "status": "out_of_stock"
         },
         {
+          "store": "Mass Tech Srls",
+          "city": "Pisticci",
+          "address": "Via Giulio Cesare,1/3, 75015 Pisticci",
+          "lat": 40.39081,
+          "lon": 16.55405,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Ciavarella Pasquale",
+          "city": "Mola di Bari",
+          "address": "Via Van Westerhout, 62/A, 70042 Mola di Bari",
+          "lat": 41.06195,
+          "lon": 17.08833,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Punto Elettrico Srls",
+          "city": "Laterza",
+          "address": "Via Industrie Conte, 74014 Laterza",
+          "lat": 40.632726,
+          "lon": 16.811511,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Liuzzi Vito",
+          "city": "Conversano",
+          "address": "Via Lgo Sassano, 26, 70014 Conversano",
+          "lat": 40.963633,
+          "lon": 17.067372,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Gorifer Srl",
+          "city": "Diamante",
+          "address": "SS.18 Km 273.800 C.da Le Monache, 87023 Diamante",
+          "lat": 39.68869,
+          "lon": 15.817969,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS DALMINE",
           "city": "Dalmine",
           "address": "Via Roggia Serio Grande, 14, 24044 Dalmine",
           "lat": 45.653892,
           "lon": 9.620445,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "IL PUNTO ELETTRICO",
+          "city": "Castellaneta",
+          "address": "Via San Francesco, 100, 74011 Castellaneta",
+          "lat": 40.628081,
+          "lon": 16.926564,
           "status": "out_of_stock"
         },
         {
@@ -3120,6 +3904,14 @@
           "address": "Via Socce, 2, 38038 Tesero",
           "lat": 46.288821,
           "lon": 11.507002,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Lattarulo Maria",
+          "city": "Mottola",
+          "address": "Via della Concordia,23, 74017 Mottola",
+          "lat": 40.63712,
+          "lon": 17.03663,
           "status": "out_of_stock"
         },
         {
@@ -3176,6 +3968,14 @@
           "address": "V.le Cavalli D'Olivola, 6, 15033 Casale Monferrato",
           "lat": 45.132625,
           "lon": 8.45095,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Multisystem Srl",
+          "city": "Massafra",
+          "address": "P.zza Dante Alighieri, 2, 74016 Massafra",
+          "lat": 40.593444,
+          "lon": 17.113321,
           "status": "out_of_stock"
         },
         {
@@ -3307,11 +4107,35 @@
           "status": "out_of_stock"
         },
         {
+          "store": "Eldom Planet Srl",
+          "city": "Taverna di Montalto Uffugo",
+          "address": "Via Giuseppe Verdi, 130, 87046 Taverna di Montalto Uffugo",
+          "lat": 39.435528,
+          "lon": 16.235322,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS CARMAGNOLA",
           "city": "Carmagnola",
           "address": "Via Sommariva, 19/1 (Parco Comm. Il Conte di Carmagnola), 10022 Carmagnola",
           "lat": 44.84601354713774,
           "lon": 7.732179477479434,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Serra Srl",
+          "city": "Corigliano Rossano",
+          "address": "Via Walt Disney, 87064 Corigliano Rossano",
+          "lat": 39.626375,
+          "lon": 16.517902,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Elettrodomestici Spagnulo",
+          "city": "Grottaglie",
+          "address": "Via A. Diaz, 28, 74023 Grottaglie",
+          "lat": 40.53722,
+          "lon": 17.432181,
           "status": "out_of_stock"
         },
         {
@@ -3323,11 +4147,27 @@
           "status": "out_of_stock"
         },
         {
+          "store": "Bellanova Giuseppe",
+          "city": "Carovigno",
+          "address": "Via C. Braico, 14, 72012 Carovigno",
+          "lat": 40.706513,
+          "lon": 17.660476,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS FRANCAVILLA FONTANA",
           "city": "Francavilla Fontana",
           "address": "Via per Grottaglie km 0,800, 72021 Francavilla Fontana",
           "lat": 40.532085,
           "lon": 17.562281,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Miniluci Srl",
+          "city": "San Marzano di San Giuseppe",
+          "address": "Via Colombo 45/c, 74020 San Marzano di San Giuseppe",
+          "lat": 40.450688,
+          "lon": 17.50286,
           "status": "out_of_stock"
         },
         {
@@ -3531,11 +4371,35 @@
           "status": "out_of_stock"
         },
         {
+          "store": "Cellular Center di Curcio Patrizia",
+          "city": "Mesoraca",
+          "address": "Via Garibaldi, 18 bis, 88838 Mesoraca",
+          "lat": 39.077689,
+          "lon": 16.790694,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Minniti Group Gra Srl",
+          "city": "Rocca Di Neto",
+          "address": "Via Aldo Moro, 44, 88821 Rocca Di Neto",
+          "lat": 39.18901,
+          "lon": 17.00615,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS LECCE",
           "city": "Lecce",
           "address": "Viale Grassi ang. Via San Pietro in Lama snc, 73100 Lecce",
           "lat": 40.34385,
           "lon": 18.15585,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Magic Srl",
+          "city": "Nardò",
+          "address": "Via XXV Luglio 68/68, 73048 Nardò",
+          "lat": 40.170876,
+          "lon": 18.037865,
           "status": "out_of_stock"
         },
         {
@@ -3563,11 +4427,43 @@
           "status": "out_of_stock"
         },
         {
+          "store": "Piccolo Pim Srl",
+          "city": "Aradeo",
+          "address": "Via Paolo VI, 58, 73040 Aradeo",
+          "lat": 40.1293,
+          "lon": 18.12259,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS - BRUNO GIOIA TAURO",
           "city": "Gioia Tauro",
           "address": "Via Nazionale, 111 (Parco Comm. Annunziata), 89013 Gioia Tauro",
           "lat": 38.40889,
           "lon": 15.91674,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Terranova Multimedia Srl",
+          "city": "Galatina",
+          "address": "Via Corigliano, 80, 73013 Galatina",
+          "lat": 40.175044,
+          "lon": 18.178659,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Tommasi Giuseppe",
+          "city": "Calimera",
+          "address": "Via Roma, 213, 73021 Calimera",
+          "lat": 40.24696,
+          "lon": 18.27192,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Moviestars SRL",
+          "city": "Taviano",
+          "address": "Via Regina Margherita,5, 73057 Taviano",
+          "lat": 39.98355,
+          "lon": 18.08155,
           "status": "out_of_stock"
         },
         {
@@ -3627,6 +4523,30 @@
           "status": "out_of_stock"
         },
         {
+          "store": "Fiorito Marcello",
+          "city": "Ugento",
+          "address": "P.za Italia,6, 73059 Ugento",
+          "lat": 39.92567,
+          "lon": 18.15666,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Enea Damiano",
+          "city": "Taurisano",
+          "address": "C.so Vanini, 42, 73056 Taurisano",
+          "lat": 39.95699,
+          "lon": 18.212487,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Monteduro Vincenzo",
+          "city": "San Cassiano",
+          "address": "Via Lecce, 16, 73020 San Cassiano",
+          "lat": 40.057612,
+          "lon": 18.331007,
+          "status": "out_of_stock"
+        },
+        {
           "store": "EURONICS - LA VIA LATTEA REGGIO CALABRIA",
           "city": "Reggio Calabria",
           "address": "Viale Calabria, 310 (Parco Comm.le Le Ninfee), 89132 Reggio Calabria",
@@ -3640,6 +4560,14 @@
           "address": "Via degli Angeli c/o Centro Comm. Gli Angeli, 73054 Presicce",
           "lat": 39.891147,
           "lon": 18.2671,
+          "status": "out_of_stock"
+        },
+        {
+          "store": "Elettrodomestici di Bruno Stefano e Francesco",
+          "city": "Otranto",
+          "address": "Via San Giovanni, 30, 73028 Otranto",
+          "lat": 40.149126,
+          "lon": 18.484982,
           "status": "out_of_stock"
         },
         {
@@ -3787,7 +4715,7 @@
           "status": "out_of_stock"
         }
       ],
-      "checked_at": "2026-12-04T22:33:12+00:00"
+      "checked_at": "2026-12-04T23:05:51+00:00"
     }
   ]
 }
