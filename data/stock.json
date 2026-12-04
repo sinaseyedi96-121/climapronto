@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T12:09:38+00:00",
+  "updated_at": "2026-12-04T12:37:50+00:00",
   "products": [
     {
       "id": "demo-pinguino",
@@ -54,7 +54,7 @@
         }
       ],
       "status": "available",
-      "checked_at": "2026-12-04T12:09:37+00:00"
+      "checked_at": "2026-12-04T12:37:46+00:00"
     },
     {
       "id": "demo-comfee",
@@ -109,7 +109,7 @@
         }
       ],
       "status": "out_of_stock",
-      "checked_at": "2026-12-04T12:09:37+00:00"
+      "checked_at": "2026-12-04T12:37:46+00:00"
     },
     {
       "id": "euronics-argo-elite-plus",
@@ -1151,8 +1151,8 @@
           "store": "EURONICS BARI SANTA CATERINA",
           "city": "Bari",
           "address": "Via Martiri delle Foibe,1 - Loc. S.ta Caterina, 70100 Bari",
-          "lat": 41.0969130564396,
-          "lon": 16.836432447386603,
+          "lat": 41.096913,
+          "lon": 16.836432,
           "status": "out_of_stock"
         },
         {
@@ -1948,7 +1948,7 @@
           "status": "out_of_stock"
         }
       ],
-      "checked_at": "2026-12-04T12:09:38+00:00"
+      "checked_at": "2026-12-04T12:37:48+00:00"
     },
     {
       "id": "euronics-samsung-monosplit",
@@ -2990,8 +2990,8 @@
           "store": "EURONICS BARI SANTA CATERINA",
           "city": "Bari",
           "address": "Via Martiri delle Foibe,1 - Loc. S.ta Caterina, 70100 Bari",
-          "lat": 41.0969130564396,
-          "lon": 16.836432447386603,
+          "lat": 41.096913,
+          "lon": 16.836432,
           "status": "out_of_stock"
         },
         {
@@ -3787,7 +3787,7 @@
           "status": "out_of_stock"
         }
       ],
-      "checked_at": "2026-12-04T12:09:38+00:00"
+      "checked_at": "2026-12-04T12:37:50+00:00"
     }
   ]
 }
