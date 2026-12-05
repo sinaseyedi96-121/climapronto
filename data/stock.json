@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T06:10:24+00:00",
+  "updated_at": "2026-12-05T06:39:13+00:00",
   "products": [
     {
       "id": "demo-pinguino",
@@ -54,7 +54,7 @@
         }
       ],
       "status": "available",
-      "checked_at": "2026-12-05T06:10:19+00:00"
+      "checked_at": "2026-12-05T06:39:12+00:00"
     },
     {
       "id": "demo-comfee",
@@ -109,7 +109,7 @@
         }
       ],
       "status": "out_of_stock",
-      "checked_at": "2026-12-05T06:10:19+00:00"
+      "checked_at": "2026-12-05T06:39:12+00:00"
     },
     {
       "id": "euronics-argo-elite-plus",
@@ -2412,7 +2412,7 @@
           "status": "out_of_stock"
         }
       ],
-      "checked_at": "2026-12-05T06:10:21+00:00"
+      "checked_at": "2026-12-05T06:39:12+00:00"
     },
     {
       "id": "euronics-samsung-monosplit",
@@ -4715,7 +4715,7 @@
           "status": "out_of_stock"
         }
       ],
-      "checked_at": "2026-12-05T06:10:24+00:00"
+      "checked_at": "2026-12-05T06:39:13+00:00"
     }
   ]
 }
