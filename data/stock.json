@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T16:34:37+00:00",
+  "updated_at": "2026-12-12T17:05:46+00:00",
   "products": [
     {
       "id": "demo-pinguino",
@@ -54,7 +54,7 @@
         }
       ],
       "status": "available",
-      "checked_at": "2026-12-12T16:34:37+00:00"
+      "checked_at": "2026-12-12T17:05:43+00:00"
     },
     {
       "id": "demo-comfee",
@@ -109,7 +109,7 @@
         }
       ],
       "status": "out_of_stock",
-      "checked_at": "2026-12-12T16:34:37+00:00"
+      "checked_at": "2026-12-12T17:05:43+00:00"
     },
     {
       "id": "euronics-argo-elite-plus",
@@ -2412,7 +2412,7 @@
           "status": "out_of_stock"
         }
       ],
-      "checked_at": "2026-12-12T16:34:37+00:00"
+      "checked_at": "2026-12-12T17:05:45+00:00"
     },
     {
       "id": "euronics-samsung-monosplit",
@@ -2424,7 +2424,7 @@
       "checker_args": {
         "pid": "202002436"
       },
-      "status": "available",
+      "status": "out_of_stock",
       "stores": [
         {
           "store": "EURONICS TERNI",
@@ -3752,7 +3752,7 @@
           "address": "Via del Piano (Parco Comm.Taggia), 18018 Arma di Taggia",
           "lat": 43.84605,
           "lon": 7.856532,
-          "status": "available"
+          "status": "out_of_stock"
         },
         {
           "store": "EURONICS POINT - PLANET",
@@ -4715,7 +4715,7 @@
           "status": "out_of_stock"
         }
       ],
-      "checked_at": "2026-12-12T16:34:37+00:00"
+      "checked_at": "2026-12-12T17:05:46+00:00"
     }
   ]
 }
