@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T16:38:44+00:00",
+  "updated_at": "2026-12-15T17:05:59+00:00",
   "products": [
     {
       "id": "demo-pinguino",
@@ -54,7 +54,7 @@
         }
       ],
       "status": "available",
-      "checked_at": "2026-12-15T16:38:44+00:00"
+      "checked_at": "2026-12-15T17:05:57+00:00"
     },
     {
       "id": "demo-comfee",
@@ -109,7 +109,7 @@
         }
       ],
       "status": "out_of_stock",
-      "checked_at": "2026-12-15T16:38:44+00:00"
+      "checked_at": "2026-12-15T17:05:57+00:00"
     },
     {
       "id": "euronics-argo-elite-plus",
@@ -121,7 +121,7 @@
       "checker_args": {
         "pid": "242018027"
       },
-      "status": "out_of_stock",
+      "status": "available",
       "stores": [
         {
           "store": "EURONICS TERNI",
@@ -873,7 +873,7 @@
           "address": "Via del Soccorso, 372/374, 71016 San Severo",
           "lat": 41.673306,
           "lon": 15.395449,
-          "status": "out_of_stock"
+          "status": "available"
         },
         {
           "store": "EURONICS MASSA",
@@ -977,7 +977,7 @@
           "address": "V.le degli Aviatori (C.C. Mongolfiera), 71122 Foggia",
           "lat": 41.445527,
           "lon": 15.543438,
-          "status": "out_of_stock"
+          "status": "available"
         },
         {
           "store": "La Torre Giuseppe",
@@ -2001,7 +2001,7 @@
           "address": "V.le Azari, 94, 28922 Verbania",
           "lat": 45.929525,
           "lon": 8.556162,
-          "status": "out_of_stock"
+          "status": "available"
         },
         {
           "store": "EURONICS POINT - LEONE",
@@ -2412,7 +2412,7 @@
           "status": "out_of_stock"
         }
       ],
-      "checked_at": "2026-12-15T16:38:44+00:00"
+      "checked_at": "2026-12-15T17:05:58+00:00"
     },
     {
       "id": "euronics-samsung-monosplit",
@@ -2424,7 +2424,7 @@
       "checker_args": {
         "pid": "202002436"
       },
-      "status": "out_of_stock",
+      "status": "available",
       "stores": [
         {
           "store": "EURONICS TERNI",
@@ -3400,7 +3400,7 @@
           "address": "Via Napoleone Colajanni snc, 43126 Parma",
           "lat": 44.81091,
           "lon": 10.293462,
-          "status": "out_of_stock"
+          "status": "available"
         },
         {
           "store": "Sa.Ma. Srl",
@@ -3752,7 +3752,7 @@
           "address": "Via del Piano (Parco Comm.Taggia), 18018 Arma di Taggia",
           "lat": 43.84605,
           "lon": 7.856532,
-          "status": "out_of_stock"
+          "status": "available"
         },
         {
           "store": "EURONICS POINT - PLANET",
@@ -4088,7 +4088,7 @@
           "address": "Via San Giorgio, 3, 09067 Elmas",
           "lat": 39.27364547668269,
           "lon": 9.054160969918273,
-          "status": "out_of_stock"
+          "status": "available"
         },
         {
           "store": "EURONICS CITY - ELETTROCENTRO OLEGGIO",
@@ -4320,7 +4320,7 @@
           "address": "Via Uscello 3 int A (Parco Comm. del Canavese), 10010 Banchette",
           "lat": 45.446601061305515,
           "lon": 7.853697260291098,
-          "status": "out_of_stock"
+          "status": "available"
         },
         {
           "store": "EURONICS - BRUNO VILLABATE",
@@ -4640,7 +4640,7 @@
           "address": "V.le del Commercio - C.da Mezzocampo, 95045 Misterbianco",
           "lat": 37.50998263729814,
           "lon": 15.023175725541348,
-          "status": "out_of_stock"
+          "status": "available"
         },
         {
           "store": "EURONICS - LA VIA LATTEA CATANIA CENTRO ULISSE",
@@ -4715,7 +4715,7 @@
           "status": "out_of_stock"
         }
       ],
-      "checked_at": "2026-12-15T16:38:44+00:00"
+      "checked_at": "2026-12-15T17:05:59+00:00"
     }
   ]
 }
