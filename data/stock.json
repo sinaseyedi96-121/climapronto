@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T05:08:43+00:00",
+  "updated_at": "2026-12-15T05:38:26+00:00",
   "products": [
     {
       "id": "demo-pinguino",
@@ -54,7 +54,7 @@
         }
       ],
       "status": "available",
-      "checked_at": "2026-12-15T05:08:41+00:00"
+      "checked_at": "2026-12-15T05:38:23+00:00"
     },
     {
       "id": "demo-comfee",
@@ -109,7 +109,7 @@
         }
       ],
       "status": "out_of_stock",
-      "checked_at": "2026-12-15T05:08:41+00:00"
+      "checked_at": "2026-12-15T05:38:23+00:00"
     },
     {
       "id": "euronics-argo-elite-plus",
@@ -972,19 +972,19 @@
           "status": "out_of_stock"
         },
         {
+          "store": "EURONICS FOGGIA CENTRO COMM.LE MONGOLFIERA",
+          "city": "Foggia",
+          "address": "V.le degli Aviatori (C.C. Mongolfiera), 71122 Foggia",
+          "lat": 41.445527,
+          "lon": 15.543438,
+          "status": "out_of_stock"
+        },
+        {
           "store": "La Torre Giuseppe",
           "city": "Foggia",
           "address": "Via Perrone, 23 ang. Via Taranto 71, 71100 Foggia",
           "lat": 41.457198,
           "lon": 15.554598,
-          "status": "out_of_stock"
-        },
-        {
-          "store": "EURONICS FOGGIA CENTRO COMM.LE MONGOLFIERA",
-          "city": "Foggia",
-          "address": "V.le degli Aviatori (C.C. Mongolfiera), 71122 Foggia",
-          "lat": 41.4403,
-          "lon": 15.54497,
           "status": "out_of_stock"
         },
         {
@@ -2412,7 +2412,7 @@
           "status": "out_of_stock"
         }
       ],
-      "checked_at": "2026-12-15T05:08:42+00:00"
+      "checked_at": "2026-12-15T05:38:25+00:00"
     },
     {
       "id": "euronics-samsung-monosplit",
@@ -3275,19 +3275,19 @@
           "status": "out_of_stock"
         },
         {
+          "store": "EURONICS FOGGIA CENTRO COMM.LE MONGOLFIERA",
+          "city": "Foggia",
+          "address": "V.le degli Aviatori (C.C. Mongolfiera), 71122 Foggia",
+          "lat": 41.445527,
+          "lon": 15.543438,
+          "status": "out_of_stock"
+        },
+        {
           "store": "La Torre Giuseppe",
           "city": "Foggia",
           "address": "Via Perrone, 23 ang. Via Taranto 71, 71100 Foggia",
           "lat": 41.457198,
           "lon": 15.554598,
-          "status": "out_of_stock"
-        },
-        {
-          "store": "EURONICS FOGGIA CENTRO COMM.LE MONGOLFIERA",
-          "city": "Foggia",
-          "address": "V.le degli Aviatori (C.C. Mongolfiera), 71122 Foggia",
-          "lat": 41.4403,
-          "lon": 15.54497,
           "status": "out_of_stock"
         },
         {
@@ -4715,7 +4715,7 @@
           "status": "out_of_stock"
         }
       ],
-      "checked_at": "2026-12-15T05:08:43+00:00"
+      "checked_at": "2026-12-15T05:38:26+00:00"
     }
   ]
 }
