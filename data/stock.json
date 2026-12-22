@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:33:34+00:00",
+  "updated_at": "2026-12-22T16:06:18+00:00",
   "products": [
     {
       "id": "demo-pinguino",
@@ -54,7 +54,7 @@
         }
       ],
       "status": "available",
-      "checked_at": "2026-12-22T15:33:33+00:00"
+      "checked_at": "2026-12-22T16:06:15+00:00"
     },
     {
       "id": "demo-comfee",
@@ -109,7 +109,7 @@
         }
       ],
       "status": "out_of_stock",
-      "checked_at": "2026-12-22T15:33:33+00:00"
+      "checked_at": "2026-12-22T16:06:15+00:00"
     },
     {
       "id": "euronics-argo-elite-plus",
@@ -2412,7 +2412,7 @@
           "status": "out_of_stock"
         }
       ],
-      "checked_at": "2026-12-22T15:33:33+00:00"
+      "checked_at": "2026-12-22T16:06:17+00:00"
     },
     {
       "id": "euronics-samsung-monosplit",
@@ -4640,7 +4640,7 @@
           "address": "V.le del Commercio - C.da Mezzocampo, 95045 Misterbianco",
           "lat": 37.50998263729814,
           "lon": 15.023175725541348,
-          "status": "available"
+          "status": "out_of_stock"
         },
         {
           "store": "EURONICS - LA VIA LATTEA CATANIA CENTRO ULISSE",
@@ -4715,7 +4715,7 @@
           "status": "out_of_stock"
         }
       ],
-      "checked_at": "2026-12-22T15:33:34+00:00"
+      "checked_at": "2026-12-22T16:06:18+00:00"
     }
   ]
 }
