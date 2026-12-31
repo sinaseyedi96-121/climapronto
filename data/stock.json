@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T21:33:24+00:00",
+  "updated_at": "2026-12-31T22:05:17+00:00",
   "products": [
     {
       "id": "demo-pinguino",
@@ -54,7 +54,7 @@
         }
       ],
       "status": "available",
-      "checked_at": "2026-12-31T21:33:23+00:00"
+      "checked_at": "2026-12-31T22:05:14+00:00"
     },
     {
       "id": "demo-comfee",
@@ -109,7 +109,7 @@
         }
       ],
       "status": "out_of_stock",
-      "checked_at": "2026-12-31T21:33:23+00:00"
+      "checked_at": "2026-12-31T22:05:14+00:00"
     },
     {
       "id": "euronics-argo-elite-plus",
@@ -873,7 +873,7 @@
           "address": "Via del Soccorso, 372/374, 71016 San Severo",
           "lat": 41.673306,
           "lon": 15.395449,
-          "status": "out_of_stock"
+          "status": "available"
         },
         {
           "store": "EURONICS MASSA",
@@ -2412,7 +2412,7 @@
           "status": "out_of_stock"
         }
       ],
-      "checked_at": "2026-12-31T21:33:24+00:00"
+      "checked_at": "2026-12-31T22:05:16+00:00"
     },
     {
       "id": "euronics-samsung-monosplit",
@@ -4715,7 +4715,7 @@
           "status": "out_of_stock"
         }
       ],
-      "checked_at": "2026-12-31T21:33:24+00:00"
+      "checked_at": "2026-12-31T22:05:17+00:00"
     }
   ]
 }
